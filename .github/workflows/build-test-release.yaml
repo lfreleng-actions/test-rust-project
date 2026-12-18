@@ -49,7 +49,7 @@ jobs:
       pull-requests: read   # repository-metadata-action queries PR data
       issues: read          # grype-scan-action reads cve-bypass issues
     # yamllint disable-line rule:line-length
-    uses: lfreleng-actions/rust-workflows/.github/workflows/build-test-release.yaml@1666626f8c3f2bb42da124e79822322fc9d7e65a  # v0.4.2
+    uses: lfreleng-actions/rust-workflows/.github/workflows/build-test-release.yaml@de9f130e42fe6e4d60b5ddd85e168dd69a8f8a0c  # v0.4.3
     with:
       version_source: "tag"
       publish_enabled: true
